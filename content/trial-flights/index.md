@@ -11,10 +11,10 @@ included:
 fly_yourself: Book a day online, then pay on the day by cash or EFTPOS. No voucher needed.
 gift: Buy a voucher and we'll post it out. The recipient books a day that suits them, and hands it over when they arrive.
 booking_steps:
-  - '**Check the roster.** We fly most non-raining Wednesdays, weekends and public holidays. Days marked "Sorry no trial flights or vouchers today" are unavailable, usually because of courses or events.'
-  - '**Click "Book"** beside the day you want, on the [roster page ↗](https://glidingmatamata.co.nz/members/roster/).'
-  - "**Choose what to book.** Pick *Trial Flight*, or *Gift Voucher Flight* if you have a voucher. The other options are for members."
-  - "**Give us your mobile number** so we can contact you if the day is cancelled. Bookings can be cancelled without penalty. If you'd rather not use the roster, [email us](mailto:flights@glidingmatamata.co.nz) and we'll book you in. To change or cancel a booking, use the [Edit booking page ↗](https://glidingmatamata.co.nz/trial_flights/editbooking/)."
+  - "**Pick a day** on our [bookings page ↗](booking). We fly most non-raining Wednesdays, weekends and public holidays."
+  - '**Press "Book a trial flight".** If a day has no button, trial flights are not available, usually because of a course or event.'
+  - "**Fill in your details.** Choose a rough time and how high you'd like to go. We need your mobile number so we can contact you if the day is cancelled."
+  - "**Bookmark the page you land on.** It's how you change or cancel your booking, at no charge. If you'd rather not book online, [email us](mailto:flights@glidingmatamata.co.nz) and we'll book you in."
 bring:
   - Sunglasses
   - A hat or cap if you have one

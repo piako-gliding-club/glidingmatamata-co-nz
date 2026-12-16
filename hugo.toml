@@ -106,7 +106,7 @@ enableRobotsTXT = true
   weight = 130
 [[menus.main]]
   name = "Roster & bookings ↗"
-  url = "https://glidingmatamata.co.nz/members/roster/"
+  url = "https://piako.gliding.net.nz/bookings"
   parent = "members"
   weight = 150
 [[menus.main]]

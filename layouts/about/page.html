@@ -1,11 +1,11 @@
 {{ define "main" }}
 {{ partial "page-head.html" . }}
 {{ with .Params }}
-{{- $h2 := "font-head font-bold text-[clamp(26px,3.6vw,40px)] tracking-[-0.02em] text-navy" -}}
+{{- $h2 := "font-head font-medium text-[clamp(26px,3.6vw,40px)] tracking-[-0.02em] text-navy" -}}
 <div class="max-w-[1100px] mx-auto px-5 md:px-16 pb-20">
   <section class="mt-12 md:mt-16 max-w-[760px]">
     <div class="eyebrow mb-3">Our mission</div>
-    <p class="font-head font-semibold text-[clamp(22px,2.6vw,28px)] leading-snug text-navy">{{ .mission }}</p>
+    <p class="font-head font-medium text-[clamp(22px,2.6vw,28px)] leading-snug text-navy">{{ .mission }}</p>
   </section>
 
   <section class="mt-16 md:mt-20 grid md:grid-cols-2 gap-10 items-start">
@@ -28,12 +28,12 @@
     <div class="card p-7 self-start">
       <ol class="space-y-4">
         {{- range $i, $s := .joining_steps }}
-        <li class="flex gap-4"><span class="flex-none size-8 rounded-full bg-navy text-white font-mono text-sm grid place-items-center">{{ add $i 1 }}</span><p class="text-[15px] text-body">{{ $s }}</p></li>
+        <li class="flex gap-4"><span class="flex-none size-8 rounded-full bg-navy text-white text-sm grid place-items-center">{{ add $i 1 }}</span><p class="text-[15px] text-body">{{ $s }}</p></li>
         {{- end }}
       </ol>
       <div class="mt-6 flex flex-col gap-3">
-        <a href="{{ partial "url.html" "/trial-flights/" }}" class="btn-gold text-center">Book a trial flight →</a>
-        <a href="{{ partial "url.html" "membership-application" }}" target="_blank" rel="noopener" class="text-center font-head font-semibold rounded-xl border-[1.5px] border-navy text-navy px-6 py-3 hover:bg-navy hover:text-white">Membership application ↗</a>
+        <a href="{{ partial "url.html" "/trial-flights/" }}" class="btn-gold text-center">Book a trial flight</a>
+        <a href="{{ partial "url.html" "membership-application" }}" target="_blank" rel="noopener" class="text-center font-head font-semibold rounded-xl border-[1.5px] border-navy text-navy px-6 py-3 hover:bg-navy hover:text-white">Membership application</a>
       </div>
     </div>
   </section>

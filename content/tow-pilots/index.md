@@ -2,7 +2,6 @@
 title: Tow pilots
 heading: Become a tow pilot
 description: Fly our tow plane at Matamata. Build hours, stay current, and keep the gliders flying.
-eyebrow: Fly with us
 intro: Every glider flight starts behind our tow plane. Tow pilots are a vital part of our operations — and a fun, low-pressure way to build hours or stay current.
 hero_image: /images/towplane.jpg
 rows:
@@ -16,6 +15,6 @@ rows:
     text: We're a volunteer-run club — tow pilots work alongside duty pilots, instructors, and ground crew to keep flying running each day we're out.
 cta:
   title: Interested in towing?
-  button: Talk to us about towing →
+  button: Talk to us about towing
   url: /contact/
 ---

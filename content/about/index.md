@@ -2,7 +2,6 @@
 title: Our club
 heading: Welcome to Piako Gliding Club
 description: Piako Gliding Club has been soaring above the Waikato from Matamata Aerodrome since 1958.
-eyebrow: About
 intro: We have been soaring above the Waikato for over 60 years.
 hero_image: /images/hero-gpk-in-tow.jpg
 mission: To provide a safe and supportive environment for glider pilots and enthusiasts to learn, train, compete, and enjoy the sport of gliding.

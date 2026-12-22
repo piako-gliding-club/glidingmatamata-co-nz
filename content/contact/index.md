@@ -2,7 +2,6 @@
 title: Contact
 heading: Get in touch
 description: Contact Piako Gliding Club — bookings, trial flight vouchers, training and committee contacts.
-eyebrow: Contact
 intro: Most of us are volunteers with regular jobs, so calls outside business hours are preferred.
 hero_image: /images/windsock.jpg
 help:

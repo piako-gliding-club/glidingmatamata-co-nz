@@ -1,14 +1,13 @@
 {{ define "main" }}
 {{ with .Params }}
 <div class="max-w-[1100px] mx-auto px-5 md:px-16">
-  <div class="pt-6 md:pt-8 font-mono text-xs text-label"><a href="{{ partial "url.html" "/trial-flights/" }}" class="hover:text-navy">Trial flights</a> &nbsp;/&nbsp; Gift vouchers</div>
+  <div class="pt-6 md:pt-8 text-sm text-muted"><a href="{{ partial "url.html" "/trial-flights/" }}" class="hover:text-navy">Trial flights</a> &nbsp;/&nbsp; Gift vouchers</div>
 
   <section class="mt-6 grid md:grid-cols-2 gap-10 items-center">
     <img src="{{ partial "url.html" .image }}" alt="Passenger and pilot in a club twin-seat glider" class="w-full aspect-[4/3] object-cover rounded-2xl">
     <div>
-      <div class="eyebrow">Gift voucher</div>
-      <h1 class="mt-2 font-head font-bold text-[clamp(34px,5vw,56px)] leading-[1.02] tracking-[-0.02em] text-navy">{{ .heading }}</h1>
-      <p class="mt-4 text-lg text-body">{{ .intro }}</p>
+      <h1 class="font-head font-medium text-[clamp(34px,5vw,56px)] leading-[1.02] tracking-[-0.02em] text-navy">{{ .heading }}</h1>
+      <p class="mt-6 text-lg text-body">{{ .intro }}</p>
       <ul class="mt-6 space-y-1.5 text-[15px] text-body">
         {{- range .perks }}<li class="flex gap-2"><span class="text-gold font-bold">✓</span><span>{{ . }}</span></li>{{ end }}
       </ul>
@@ -16,14 +15,14 @@
   </section>
 
   <section class="mt-16">
-    <h2 class="font-head font-bold text-[clamp(26px,3.6vw,40px)] tracking-[-0.02em] text-navy mb-6">Three options</h2>
+    <h2 class="font-head font-medium text-[clamp(26px,3.6vw,40px)] tracking-[-0.02em] text-navy mb-6">Three options</h2>
     {{ partial "flight-cards.html" . }}
   </section>
 
   <section class="mt-16 md:mt-20 pb-20 max-w-[760px]">
-    <h2 class="font-head font-bold text-[clamp(26px,3.6vw,40px)] tracking-[-0.02em] text-navy mb-2">How it works</h2>
+    <h2 class="font-head font-medium text-[clamp(26px,3.6vw,40px)] tracking-[-0.02em] text-navy mb-2">How it works</h2>
     <div class="text-body prose-links [&_h3]:font-head [&_h3]:font-semibold [&_h3]:text-xl [&_h3]:text-navy [&_h3]:mt-8 [&_h3]:mb-2 [&_p]:mt-3 [&_ul]:mt-3 [&_ul]:pl-5 [&_ul]:list-disc [&_li+li]:mt-1 [&_strong]:text-navy">{{ $.Content }}</div>
-    <p class="mt-8 text-sm text-muted">Flying yourself? <a href="{{ hugo.Data.settings.booking_url }}" target="_blank" rel="noopener" class="text-navy font-semibold underline underline-offset-4">Just book and pay on the day ↗</a></p>
+    <p class="mt-8 text-sm text-muted">Flying yourself? <a href="{{ hugo.Data.settings.booking_url }}" target="_blank" rel="noopener" class="text-navy font-semibold underline underline-offset-4">Just book and pay on the day</a></p>
   </section>
 </div>
 {{ end }}

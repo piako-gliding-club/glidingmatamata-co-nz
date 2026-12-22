@@ -32,4 +32,4 @@ Once your payment arrives, we post the voucher or organise pick-up within 24 to 
 
 ### 4. They book a flight
 
-The recipient [books a day online ↗](booking) that suits them, the same way as any trial flight, and brings the voucher on the day.
+The recipient [books a day online](booking) that suits them, the same way as any trial flight, and brings the voucher on the day.

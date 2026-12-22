@@ -105,12 +105,12 @@ enableRobotsTXT = true
   parent = "members"
   weight = 130
 [[menus.main]]
-  name = "Roster & bookings ↗"
+  name = "Roster & bookings"
   url = "https://piako.gliding.net.nz/bookings"
   parent = "members"
   weight = 150
 [[menus.main]]
-  name = "Events ↗"
+  name = "Events"
   url = "https://piako.gliding.net.nz/events"
   parent = "members"
   weight = 160

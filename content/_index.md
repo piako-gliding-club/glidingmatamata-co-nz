@@ -26,12 +26,12 @@ paths:
     url: /members/
     image: /images/members.jpg
 conditions:
-  - text: Webcams & weather →
+  - text: Webcams & weather
     url: /weather/
-  - text: RASP forecast ↗
+  - text: RASP forecast
     url: http://rasp.nz/
-  - text: MetService ↗
+  - text: MetService
     url: https://www.metservice.com/rural/waikato#!/matamata
-  - text: Glider tracking ↗
+  - text: Glider tracking
     url: https://gliding.net.nz/tracking
 ---

@@ -11,7 +11,7 @@ rows:
 
     Second-club members aren''t rostered as Duty Pilot. Questions about the role or the roster go to the [Secretary](/contact/#secretary).'
 - title: Can't make your rostered day?
-  text: 'The roster for the next two weeks is emailed every Wednesday, and is always on the [roster page ↗](booking). Check which days you''re on.
+  text: 'The roster for the next two weeks is emailed every Wednesday, and is always on the [roster page](booking). Check which days you''re on.
 
 
     If you can''t do a day you''re rostered for, **it''s up to you to organise a swap** with another member. Then tell the duty instructor, so they can update the roster.'

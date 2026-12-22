@@ -10,9 +10,9 @@ webcams:
     subtitle: Towards Matamata
     image: https://webcam.pear.co.nz/pic4_2400.jpg
 webcam_links:
-  - text: Facing west from the airfield ↗
+  - text: Facing west from the airfield
     url: https://live.harvest.com/?cmd=sitecameragallery&hsn=12059&sid=11315
-  - text: Webcam timelapse ↗
+  - text: Webcam timelapse
     url: https://glidingmatamata.co.nz/about/webcam_timelapse/
 aerodrome_embed: https://aip.aero/nz/embed/?icao=NZMA&type=tabs&lang=en&theme=auto&accent=2d6a9a
 forecasts:

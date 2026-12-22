@@ -5,8 +5,8 @@
 
   <section class="mt-12">
     <div class="flex flex-wrap items-baseline justify-between gap-2 mb-5">
-      <h2 class="font-head font-bold text-3xl text-navy">Webcams</h2>
-      <span class="font-mono text-xs text-label">Images refresh each time you load the page</span>
+      <h2 class="font-head font-medium text-3xl text-navy">Webcams</h2>
+      <span class="text-sm text-muted">Images refresh each time you load the page</span>
     </div>
     <div class="grid md:grid-cols-2 gap-[18px]">
       {{- range .webcams }}
@@ -14,7 +14,7 @@
         <img src="{{ .image }}" alt="Webcam {{ lower .title }}" loading="lazy" class="w-full aspect-video object-cover bg-card-line">
         <div class="flex justify-between items-baseline gap-3 px-5 py-4">
           <span><span class="font-head font-semibold text-navy">{{ .title }}</span> <span class="text-sm text-muted">{{ .subtitle }}</span></span>
-          <span class="text-sm font-semibold text-gold whitespace-nowrap">View larger ↗</span>
+          <span class="text-sm font-semibold text-gold whitespace-nowrap">View larger</span>
         </div>
       </a>
       {{- end }}
@@ -27,8 +27,8 @@
   {{- with .aerodrome_embed }}
   <section class="mt-16">
     <div class="flex flex-wrap items-baseline justify-between gap-2 mb-5">
-      <h2 class="font-head font-bold text-3xl text-navy">NZMA aerodrome information</h2>
-      <span class="font-mono text-xs text-label">METAR, NOTAMs and aerodrome data via aip.aero</span>
+      <h2 class="font-head font-medium text-3xl text-navy">NZMA aerodrome information</h2>
+      <span class="text-sm text-muted">METAR, NOTAMs and aerodrome data via aip.aero</span>
     </div>
     <iframe src="{{ . }}" title="NZMA aerodrome information" loading="lazy" class="w-full h-[560px] card"></iframe>
   </section>
@@ -36,11 +36,11 @@
 
   {{- range slice (dict "title" "Forecasts" "items" .forecasts) (dict "title" "Weather stations" "items" .stations) }}
   <section class="mt-16">
-    <h2 class="font-head font-bold text-3xl text-navy mb-5">{{ .title }}</h2>
+    <h2 class="font-head font-medium text-3xl text-navy mb-5">{{ .title }}</h2>
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-[18px]">
       {{- range .items }}
       <a href="{{ .url }}" target="_blank" rel="noopener" class="card card-hover p-5 flex flex-col gap-1.5">
-        <span class="font-head font-semibold text-lg text-navy">{{ .title }} <span class="text-gold">↗</span></span>
+        <span class="font-head font-semibold text-lg text-navy">{{ .title }}</span>
         <span class="text-sm text-muted">{{ .text }}</span>
       </a>
       {{- end }}

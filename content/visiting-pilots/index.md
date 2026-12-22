@@ -2,7 +2,6 @@
 title: Visiting pilots
 heading: We welcome visiting pilots
 description: Flying at Matamata as a visiting glider pilot — options, airfield briefing and practical information.
-eyebrow: Fly with us
 intro: Come fly with us for a day, a weekend, or longer. Here's what's involved depending on how you'd like to fly.
 hero_image: /images/windsock.jpg
 options:
@@ -27,31 +26,31 @@ briefing:
   - title: Airspace
     text: Controlled airspace starts at 4,500 ft, and can be raised to 6,500 ft locally by asking ATC to open G254 Matamata (Bay Approach, 119.5 MHz).
 briefing_links:
-  - text: Airfield briefing (PDF) ↗
+  - text: Airfield briefing (PDF)
     url: https://drive.google.com/file/d/1YP7NUF2KNDqHyWfQFeB4LTEnD9h5jytb/view
-  - text: Presentation (PowerPoint) ↗
+  - text: Presentation (PowerPoint)
     url: https://drive.google.com/file/d/1AV9Eu0EL00srD6Jw2CibW7hMrOA94yoS/view
-  - text: Airspace files ↗
+  - text: Airspace files
     url: https://drive.google.com/drive/folders/14AtNVj8v5lQk9P-M2ljj-t2z8qnhhxpW
 good_to_know:
   - Staying longer term? Members are expected to help out — duty pilot, instructor, or tow pilot.
   - Gliders aren't available for full-day use without prior arrangement. Twin flights are usually 1–2 hours.
-  - Basic accommodation is available on-site via the [Matamata Soaring Centre ↗](https://msc.gliding.co.nz/accommodation) — plan to arrive on a flying day, or organise a key in advance.
+  - Basic accommodation is available on-site via the [Matamata Soaring Centre](https://msc.gliding.co.nz/accommodation) — plan to arrive on a flying day, or organise a key in advance.
   - Public transport to the airfield is limited — we recommend hiring a car.
   - "Looking for a local challenge? Try our [club tasks](/club-tasks/): set cross-country courses from Matamata, with task boards in the clubrooms."
 nearby_clubs:
-  - text: Auckland Aviation Sports Club, Whenuapai ↗
+  - text: Auckland Aviation Sports Club, Whenuapai
     url: http://www.ascgliding.org/
-  - text: Auckland Gliding Club, Drury ↗
+  - text: Auckland Gliding Club, Drury
     url: http://www.glidingauckland.co.nz/
-  - text: Tauranga Gliding Club ↗
+  - text: Tauranga Gliding Club
     url: http://www.glidingtauranga.co.nz/
-  - text: Taupo Gliding Club ↗
+  - text: Taupo Gliding Club
     url: http://www.taupoglidingclub.co.nz/
-  - text: Vintage Kiwi Glider Club ↗
+  - text: Vintage Kiwi Glider Club
     url: http://vintagekiwi.gliding.co.nz/
 cta:
   title: Planning a visit?
-  button: Get in touch →
+  button: Get in touch
   url: /contact/
 ---

@@ -34,3 +34,7 @@ If it fails with "isn't installed", the App needs installing on the org (with ac
   - Shared links live in `data/settings.yml` as `<name>_url` (with a `.pages.yml` field). Use the bare name with hyphens as the URL anywhere (`[form](membership-application)`, a front-matter `url:`); `layouts/_partials/url.html` resolves it, and an unknown name fails the build.
   - Roles link to their Contact card (`/contact/#secretary`) rather than naming the person.
   - Prices link to `/fees/` rather than being restated.
+- Keep the design plain:
+  - Don't type arrows (↗, →) into links or buttons. `main.css` adds a small icon to text links that leave the site.
+  - Only put a small label (`eyebrow`) above a heading if it says something the heading doesn't.
+  - Use fonts already on the reader's device. Don't add web fonts.

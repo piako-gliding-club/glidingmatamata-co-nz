@@ -3,13 +3,10 @@
 <header class="sticky top-0 z-50 flex items-center gap-4 px-5 md:px-16 py-3.5 bg-page/90 backdrop-blur border-b border-line">
   <a href="{{ partial "url.html" "/" }}" class="flex items-center gap-3.5 mr-auto" aria-label="Piako Gliding Club — home">
     <img src="{{ partial "url.html" "images/logo.svg" }}" alt="" width="46" height="47" class="size-9 sm:size-[46px]">
-    <span class="leading-tight">
-      <span class="block font-logo font-bold text-[15px] sm:text-[19px] tracking-[0.5px] text-navy whitespace-nowrap">PIAKO GLIDING CLUB</span>
-      <span class="block font-logo font-medium text-[9.5px] tracking-[2.5px] text-label mt-0.5">MATAMATA · NEW ZEALAND</span>
-    </span>
+    <img src="{{ partial "url.html" "images/wordmark.svg" }}" alt="" class="h-[26px] sm:h-[33px] w-auto">
   </a>
 
-  <nav class="hidden lg:flex items-center gap-1 text-sm font-medium text-navy" aria-label="Main">
+  <nav class="hidden xl:flex items-center gap-1 text-sm font-medium text-navy" aria-label="Main">
     {{- range site.Menus.main }}
       {{- $active := or ($page.IsMenuCurrent "main" .) ($page.HasMenuCurrent "main" .) }}
       <div class="relative group">
@@ -27,10 +24,10 @@
         {{- end }}
       </div>
     {{- end }}
-    <a href="{{ $book }}" target="_blank" rel="noopener" class="btn-gold ml-1.5 !px-5 !py-2.5 text-sm">Book a flight ↗</a>
+    <a href="{{ $book }}" target="_blank" rel="noopener" class="btn-gold ml-1.5 !px-5 !py-2.5 text-sm">Book a flight</a>
   </nav>
 
-  <details id="mobile-menu" class="lg:hidden group">
+  <details id="mobile-menu" class="xl:hidden group">
     <summary class="flex items-center gap-2 px-3.5 py-2.5 rounded-xl border-[1.5px] border-navy text-navy font-head font-semibold text-sm cursor-pointer select-none">
       <svg class="size-5 group-open:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       <svg class="size-5 hidden group-open:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -59,7 +56,7 @@
         <a href="{{ .URL }}" class="py-4 border-b border-line font-head font-semibold text-xl text-navy">{{ .Name }}</a>
         {{- end }}
       {{- end }}
-      <a href="{{ $book }}" target="_blank" rel="noopener" class="btn-gold mt-6 text-center">Book a flight ↗</a>
+      <a href="{{ $book }}" target="_blank" rel="noopener" class="btn-gold mt-6 text-center">Book a flight</a>
     </nav>
   </details>
 </header>

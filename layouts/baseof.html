@@ -17,9 +17,6 @@
   <meta name="twitter:card" content="summary_large_image">
   {{ if .IsHome }}{{ partial "structured-data.html" . }}{{ end }}
   <link rel="icon" href="{{ partial "url.html" "images/logo.svg" }}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Space+Grotesk:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
   {{ with resources.Get "css/main.css" }}
     {{ with . | css.TailwindCSS (dict "minify" (not hugo.IsDevelopment)) | fingerprint }}
       <link rel="stylesheet" href="{{ .RelPermalink }}">

@@ -5,8 +5,10 @@
   {{- if eq .Page $page }}{{ $found = true }}{{ end }}
 {{- end }}{{ $found = false }}{{ end -}}
 {{- with $next }}
-<a href="{{ .URL }}" class="mt-14 flex items-center justify-between gap-4 card card-hover p-6">
-  <span><span class="block font-mono text-xs tracking-[0.2em] uppercase text-label">Next</span><span class="block mt-1 font-head font-semibold text-xl text-navy">{{ .Name }}</span></span>
-  <span class="text-2xl text-navy" aria-hidden="true">→</span>
-</a>
+<nav aria-label="Next page" class="mt-12 flex justify-end">
+  <a href="{{ .URL }}" class="inline-flex items-center gap-2 py-2.5 font-semibold text-navy hover:text-gold">
+    <span class="underline underline-offset-4">Next: {{ .Name }}</span>
+    <svg aria-hidden="true" width="9" height="14" viewBox="0 0 9 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0"><path d="M1.5 1.5L7 7l-5.5 5.5"/></svg>
+  </a>
+</nav>
 {{- end }}

@@ -11,6 +11,32 @@ groups:
   - title: Constitution
     description: Current club constitution and rules
     url: https://drive.google.com/file/d/1yVw7urcvOSS6Yp1L6OACfQYBzKWmyjnU/view?usp=drive_link
+- title: Forms
+  links:
+  - title: Membership application
+    description: Join or renew
+    url: membership-application
+  - title: Landout slips and paper flying sheets
+    description: For reporting landouts and logging flights on paper
+    url: https://drive.google.com/drive/folders/1upAZt1LsNbPzddJm_54d0LA_1ENMe2OH
+  - title: GNZ operational forms
+    description: Ops forms from Gliding New Zealand, including medical declarations
+    url: gnz-ops-forms
+- title: Committee
+  links:
+  - title: Committee meeting minutes
+    description: Monthly meetings, newest first
+    url: https://drive.google.com/drive/folders/1lM-v3GWpzQN7bWnAvw1QMufJ_oFmcTea
+    members_only: true
+  - title: AGM & SGM minutes
+    description: Annual and special general meetings
+    url: ''
+  - title: Job descriptions
+    description: The responsibilities of each committee position
+    url: ''
+  - title: Committee members history
+    description: Who has held each role over the years
+    url: ''
 - title: Flying day procedures
   links:
   - title: Gridding procedures
@@ -33,22 +59,6 @@ groups:
   - title: Trophies
     description: What each club trophy is for, and past winners
     url: /trophies/
-- title: Forms
-  links:
-  - title: Membership application
-    description: Join or renew
-    url: membership-application
-  - title: Time sheets & landout slips
-    description: For logging flights and reporting landouts
-    url: https://drive.google.com/drive/folders/1upAZt1LsNbPzddJm_54d0LA_1ENMe2OH
-  - title: Medical forms
-    description: Medical declaration for solo flying
-    url: ''
-- title: GNZ forms
-  links:
-  - title: GNZ operational forms
-    description: Ops forms from Gliding New Zealand
-    url: gnz-ops-forms
 - title: Aircraft
   links:
   - title: Aircraft & manuals
@@ -59,23 +69,6 @@ groups:
   - title: Clubrooms IT setup
     description: The IT systems at the clubrooms, and how to use them
     url: ''
-- title: Committee
-  links:
-  - title: Committee meeting minutes
-    description: Monthly meetings, newest first
-    url: https://drive.google.com/drive/folders/1lM-v3GWpzQN7bWnAvw1QMufJ_oFmcTea
-  - title: AGM & SGM minutes
-    description: Annual and special general meetings
-    url: ''
-  - title: Job descriptions
-    description: The responsibilities of each committee position
-    url: ''
-  - title: Committee members history
-    description: Who has held each role over the years
-    url: ''
-  - title: Membership list
-    description: Members only — contact details for current members
-    url: https://piako.gliding.net.nz/members
 - title: Handy links
   links:
   - title: WentFlying

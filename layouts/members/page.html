@@ -13,8 +13,9 @@
       {{- $row := "flex items-center justify-between gap-4 px-5 py-4" }}
       {{- if .url }}
       <a href="{{ $href }}" {{ if $ext }}target="_blank" rel="noopener"{{ end }} class="{{ $row }} group hover:bg-[#f5f8fb]">
-        <span><span class="block font-semibold text-navy underline-offset-4 group-hover:underline">{{ .title }}</span>{{ with .description }}<span class="block text-[15px] text-muted">{{ . }}</span>{{ end }}</span>
-        <span class="flex-none text-sm font-semibold text-navy">{{ if strings.Contains $href "drive.google" }}Google Drive{{ else if $ext }}Open{{ else }}Read{{ end }}</span>
+        <span><span class="block font-semibold text-navy underline-offset-4 group-hover:underline">{{ .title }}</span>{{ with .description }}<span class="block text-[15px] text-muted">{{ . }}</span>{{ end }}
+          {{- if .members_only }}<span class="block mt-2 text-[15px] text-muted">Members only. Open the link and request access in Google Drive. If you aren't given access, email the secretary at {{ partial "secretary-email.html" . }}.</span>{{ end }}</span>
+        {{- if $ext }}<span class="ext-icon flex-none text-navy" aria-hidden="true"></span>{{ end }}
       </a>
       {{- else }}
       <div class="{{ $row }}">

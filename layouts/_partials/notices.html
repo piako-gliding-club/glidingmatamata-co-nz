@@ -5,13 +5,13 @@
 {{- end -}}
 {{- with $live }}
 <div id="notices" class="bg-deep text-white">
-  <ul class="max-w-[1200px] mx-auto px-5 md:px-16 py-1.5 divide-y divide-white/10">
+  <ul class="max-w-[1200px] mx-auto px-5 md:px-16 py-2 divide-y divide-white/10">
     {{- range . }}
-    <li data-until="{{ time.Format "2006-01-02" .show_until }}" class="flex flex-wrap items-baseline gap-x-5 gap-y-1 py-2.5">
+    <li data-until="{{ time.Format "2006-01-02" .show_until }}" class="flex flex-wrap items-baseline gap-x-5 gap-y-1.5 py-3">
       <span class="flex items-center gap-2.5 w-full sm:w-[150px] flex-none text-sm font-semibold text-gold">
         <span class="size-[7px] rounded-full bg-gold"></span>Notice
       </span>
-      <span class="font-head font-semibold">{{ .title }}</span>
+      <span class="text-[15px] font-semibold">{{ .title }}</span>
       <span class="text-sm text-white/75 flex-[1_1_260px]">{{ .details }}</span>
       {{- if .link_url }}<a href="{{ partial "url.html" .link_url }}" class="text-sm font-semibold text-gold whitespace-nowrap hover:underline">{{ .link_text | default "More" }}</a>{{ end }}
     </li>

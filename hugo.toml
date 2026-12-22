@@ -110,6 +110,11 @@ enableRobotsTXT = true
   parent = "members"
   weight = 150
 [[menus.main]]
+  name = "Membership list"
+  url = "https://piako.gliding.net.nz/members"
+  parent = "members"
+  weight = 155
+[[menus.main]]
   name = "Events"
   url = "https://piako.gliding.net.nz/events"
   parent = "members"

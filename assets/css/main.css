@@ -33,7 +33,8 @@
 @utility prose-links { & a { @apply text-navy font-semibold underline underline-offset-4; } }
 
 /* Mark links to other sites. Buttons and cards are left alone; everything with an http href is external (our own links are relative). */
-a[href^="http"]:not(.btn-gold, .card, .rounded-xl, .flex)::after {
+a[href^="http"]:not(.btn-gold, .card, .rounded-xl, .flex)::after,
+.ext-icon::after {
   content: "";
   display: inline-block;
   width: 0.7em;

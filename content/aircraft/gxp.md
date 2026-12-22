@@ -20,11 +20,11 @@ stats:
   value: '21.3'
 documents:
 - title: Flight manual
-  url: ''
+  url: https://drive.google.com/file/d/1kc64z-34IqDbrInsn12vbrJ2UDBKI0tz/view
 - title: Documents
-  url: ''
+  url: https://drive.google.com/drive/folders/1fLpoPrNI-3rexD00P5J5_VzLboTvm8TX
 - title: Type conversion notes
-  url: https://glidingmatamata.co.nz/pilots_info/fleet/gxp/type_conversion_notes_gxp/
+  url: https://drive.google.com/file/d/1z01f0YfbFxl2iPRPrntpuVshgFbWS4iD/view
 ---
 
 The Discus replaced the Standard Cirrus, and was the first production sailplane with a swept-back leading edge. Its fuselage and tail were adapted from the Schempp-Hirth Ventus.

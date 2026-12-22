@@ -20,9 +20,9 @@ stats:
   value: 42 proposals
 documents:
 - title: Flight manual
-  url: ''
+  url: https://drive.google.com/file/d/1yBnStuzmJ5F7b0ZQi78FuTTmbYKc3lCg/view
 - title: Documents
-  url: ''
+  url: https://drive.google.com/drive/folders/1w8L7g1sNxQupDD2tXecYb1soLHigXIg8
 ---
 
 The PW-5 Smyk was designed by a faculty and student team at Warsaw University of Technology. It was chosen unanimously from 42 design proposals to become the first World Class glider, a simple, low-cost sailplane meant to level the field in competition.

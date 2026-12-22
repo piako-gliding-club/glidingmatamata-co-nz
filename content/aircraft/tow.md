@@ -20,9 +20,9 @@ stats:
   value: Rotax 912, about 100 hp
 documents:
 - title: Flight manual
-  url: ''
+  url: https://drive.google.com/file/d/1CiEFJRO60IZA8A4jtiglW9nqmiLMyF8h/view
 - title: Documents
-  url: ''
+  url: https://drive.google.com/drive/folders/1Fv4BMjxrFWoBA7eqIoNkjV5hXDGyQRrl
 ---
 
 The Bristell NG 5 was designed by Milan Bristela and is a two-seat, side-by-side light-sport aircraft of mostly aluminium construction. BRM Aero has built hundreds of them, and the first NG 5 was registered in New Zealand in 2013.

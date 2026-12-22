@@ -14,7 +14,7 @@ stats:
   value: Two
 documents:
 - title: Documents
-  url: ''
+  url: https://drive.google.com/drive/folders/1U767mukUDHdl7vcW-MKVCD5M1o6WFRPE
 ---
 
 The club winch is a V8-powered, two-drum machine. It launches gliders by reeling in a cable, with no tow plane needed, which makes launches quick and cheap.

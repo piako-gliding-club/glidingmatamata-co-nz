@@ -20,9 +20,9 @@ stats:
   value: About 1,200
 documents:
 - title: Flight manual
-  url: ''
+  url: https://drive.google.com/file/d/1Jf0QBbqNm2wt3u9AS0U3Yq4MDzVbhmn4/view
 - title: Documents
-  url: ''
+  url: https://drive.google.com/drive/folders/11pdlJ9vi87Kv3_T2Buj7tkLgCFbo8VVD
 ---
 
 The Astir was the first glider Burkhart Grob designed, with its first flight in December 1974. It was a hit, and the Club Astir III is a later development of the same line. A glassfibre club glider with solid all-round performance, it gives pilots an affordable first taste of a glass ship.

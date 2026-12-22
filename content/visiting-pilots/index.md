@@ -28,11 +28,11 @@ briefing:
     text: Controlled airspace starts at 4,500 ft, and can be raised to 6,500 ft locally by asking ATC to open G254 Matamata (Bay Approach, 119.5 MHz).
 briefing_links:
   - text: Airfield briefing (PDF) ↗
-    url: https://glidingmatamata.co.nz/pilots_info/visiting_pilots_information/495.file
+    url: https://drive.google.com/file/d/1YP7NUF2KNDqHyWfQFeB4LTEnD9h5jytb/view
   - text: Presentation (PowerPoint) ↗
-    url: https://glidingmatamata.co.nz/pilots_info/visiting_pilots_information/541.file
+    url: https://drive.google.com/file/d/1AV9Eu0EL00srD6Jw2CibW7hMrOA94yoS/view
   - text: Airspace files ↗
-    url: https://glidingmatamata.co.nz/pilots_info/airspace_files/
+    url: https://drive.google.com/drive/folders/14AtNVj8v5lQk9P-M2ljj-t2z8qnhhxpW
 good_to_know:
   - Staying longer term? Members are expected to help out — duty pilot, instructor, or tow pilot.
   - Gliders aren't available for full-day use without prior arrangement. Twin flights are usually 1–2 hours.

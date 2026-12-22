@@ -22,9 +22,9 @@ stats:
   value: 270 km/h
 documents:
 - title: Flight manual
-  url: ''
+  url: https://drive.google.com/file/d/1Hu9-CqXhiEK09t0apONuqHp82T-xpKO-/view
 - title: Documents
-  url: ''
+  url: https://drive.google.com/drive/folders/1mqdy__OHXCMKg0nh3tLajCq0ey69hm3E
 ---
 
 The DG-1000 family first flew in July 2000 at Speyer in Germany. The DG-1001Club neo is the version aimed at clubs, with winglets tuned for instruction and forgiving stall behaviour. With a glide ratio of over 40:1 and a low sink rate, a student launched on the winch has a good chance of finding a thermal, which means more time in the air to learn from.

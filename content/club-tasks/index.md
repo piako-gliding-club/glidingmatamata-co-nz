@@ -52,9 +52,9 @@ Dave McPherson suggested these tasks when he first set up the trophy (as the Cen
 
 ## Downloads
 
-- [Proving Grounds task sheet](/files/tasks/proving-grounds-task-sheet.pdf) (PDF)
-- [Care 200 task sheet](/files/tasks/care-200-task-sheet.pdf) (PDF)
-- [Care 200 task and waypoints](/files/tasks/care200.cup) (SeeYou .cup)
-- [PGC and MSC club tasks](/files/tasks/pgc-msc-club-tasks.cup) (SeeYou .cup)
-- [Club Captain's Challenge](/files/tasks/club-captains-challenge.xlsx) (spreadsheet): keep track of personal flying challenges, provided by Bill Mace
-- [Precision landing score card](/files/tasks/precision-landing-score-card.xlsx) (spreadsheet): rules and scoring for the precision landing contest
+- [Proving Grounds task sheet](https://drive.google.com/file/d/1jKENi6bmCLTSmTHLK9MeZXFHj06ibr2J/view) (PDF)
+- [Care 200 task sheet](https://drive.google.com/file/d/138CU0DrXAQ55HhwgP77YOGGgKQZN7p0T/view) (PDF)
+- [Care 200 task and waypoints](https://drive.google.com/file/d/1aYeVQ4v2lvaZWd8aLoGjeh_GJhvrxkqq/view) (SeeYou .cup)
+- [PGC and MSC club tasks](https://drive.google.com/file/d/1ybbhEio6VI1EBpy1RXarJbEd4obGjaNH/view) (SeeYou .cup)
+- [Club Captain's Challenge](https://drive.google.com/file/d/1KkIwm87cNxA9UKfs7xRPbZOfrSc045DX/view) (spreadsheet): keep track of personal flying challenges, provided by Bill Mace
+- [Precision landing score card](https://drive.google.com/file/d/1JaOqTHYOLHPj7zwzfRZWdFl-V5w9eUiV/view) (spreadsheet): rules and scoring for the precision landing contest

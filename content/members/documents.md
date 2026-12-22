@@ -24,7 +24,7 @@ groups:
     url: /members/non-rostered-days/
   - title: Start of Season Briefing notes
     description: Notes from the compulsory briefing
-    url: ''
+    url: https://drive.google.com/drive/folders/1Dm7ROyFhPkg1BHN8j2wSSvl0aHoJcdS-
 - title: Club tasks and trophies
   links:
   - title: Club tasks
@@ -40,7 +40,7 @@ groups:
     url: membership-application
   - title: Time sheets & landout slips
     description: For logging flights and reporting landouts
-    url: ''
+    url: https://drive.google.com/drive/folders/1upAZt1LsNbPzddJm_54d0LA_1ENMe2OH
   - title: Medical forms
     description: Medical declaration for solo flying
     url: ''
@@ -86,5 +86,5 @@ groups:
     url: https://gliding.net.nz/tracking
   - title: Glider contests
     description: Competitions and contest information
-    url: https://glidingmatamata.co.nz/pilots_info/glider_contests/
+    url: https://drive.google.com/file/d/1DTbPSeLCCLdFyeoEdInjHoqJBtjLZZF5/view
 ---

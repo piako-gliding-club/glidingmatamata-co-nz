@@ -20,11 +20,9 @@ stats:
   value: 85 km/h
 documents:
 - title: Flight manual
-  url: ''
+  url: https://drive.google.com/file/d/1lYF7vNvpzvAWw28lyRjyQV7v6gTkRtBA/view
 - title: Documents
-  url: ''
+  url: https://drive.google.com/drive/folders/1lbXJNNqGrgholP0Hq8Ea8ofrzT5wS4E4
 ---
 
 The SZD-50 Puchacz was designed by Adam Meus as the successor to the Bocian, the stork that taught a generation of pilots to fly. It is approved for aerobatics, including inverted flight and rolling manoeuvres, which says a lot about how strongly it is built. Its airbrakes open above and below the wings and work so well that it can descend very steeply.
-
-The club also flies a second Puchacz, ZK-GPC.
